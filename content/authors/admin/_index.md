@@ -46,7 +46,7 @@ social:
   link: https://twitter.com/ArbyAbood
 - icon: google-scholar
   icon_pack: ai
-  link: https://scholar.google.com/citations?user=bN1CqSQAAAAJ&hl=en
+  link: https://scholar.google.com/citations?user=yxb245oAAAAJ&hl=en
 - icon: github
   icon_pack: fab
   link: https://github.com/aa9gj
